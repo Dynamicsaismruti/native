@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nayagarh Geographic Region</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      background: #f8fafc;
+      color: #222;
+    }
+    header {
+      background: linear-gradient(90deg, #fbbf24 60%, #f59e42 100%);
+      color: #fff;
+      padding: 1.5rem 0 1rem 0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+      font-weight: 700;
+    }
+    header p {
+      margin: 0.5rem 0 0 0;
+      font-size: 1.1rem;
+      font-weight: 400;
+    }
+    .hero {
+      background: url('image/geography.jpg') center/cover no-repeat;
+      min-height: 320px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-shadow: 0 2px 8px #000a;
+      flex-direction: column;
+      padding: 3rem 1rem;
+    }
+    .hero h2 {
+      font-size: 2.2rem;
+      margin: 0 0 0.5rem 0;
+      font-weight: 700;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin: 0 0 1.5rem 0;
+      max-width: 600px;
+    }
+    .explore-btn {
+      background: #fbbf24;
+      color: #fff;
+      border: none;
+      padding: 0.8rem 2rem;
+      border-radius: 30px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 2px 8px #0002;
+      transition: background 0.2s;
+    }
+    .explore-btn:hover {
+      background: #f59e42;
+    }
+    .section {
+      max-width: 1100px;
+      margin: 2.5rem auto;
+      padding: 0 1rem;
+    }
+    .section h3 {
+      font-size: 1.7rem;
+      margin-bottom: 1.2rem;
+      color: #f59e42;
+      font-weight: 700;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 2px 12px #0001;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+      display: flex;
+      flex-direction: column;
+    }
+    .card:hover {
+      transform: translateY(-6px) scale(1.03);
+      box-shadow: 0 6px 24px #0002;
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 1.1rem 1rem 1.2rem 1rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .card-content h4 {
+      margin: 0 0 0.5rem 0;
+      font-size: 1.2rem;
+      color: #222;
+      font-weight: 600;
+    }
+    .card-content p {
+      margin: 0 0 1rem 0;
+      color: #555;
+      font-size: 0.98rem;
+      flex: 1;
+    }
+    .card-content a {
+      color: #f59e42;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.98rem;
+      transition: color 0.2s;
+    }
+    .card-content a:hover {
+      color: #b45309;
+      text-decoration: underline;
+    }
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 2rem 1rem 1rem 1rem;
+      margin-top: 3rem;
+      font-size: 1rem;
+    }
+    @media (max-width: 600px) {
+      .hero h2 { font-size: 1.3rem; }
+      .section h3 { font-size: 1.1rem; }
+      .card img { height: 120px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Nayagarh Geographic Region</h1>
+    <p>Explore the beauty, culture, and nature of Nayagarh, Odisha</p>
+  </header>
+  <section class="hero">
+    <h2>Welcome to Nayagarh</h2>
+    <p>Discover the unique landscapes, vibrant festivals, and rich heritage of Nayagarh district. From lush forests and rivers to ancient temples and colorful traditions, there's something for every explorer.</p>
+    <button class="explore-btn" onclick="scrollToSection('explore')">Explore Now</button>
+  </section>
+  <section class="section" id="explore">
+    <h3>Highlights of Nayagarh</h3>
+    <div class="cards">
+      <div class="card">
+        <img src="image/durga.jpg" alt="Durga Puja Nayagarh">
+        <div class="card-content">
+          <h4>Durga Puja Festival</h4>
+          <p>Experience the grandeur and devotion of Durga Puja, celebrated with vibrant processions and artistic pandals across Nayagarh.</p>
+          <a href="#">Learn More</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="image/satkosia.jpeg" alt="Satkosia Gorge">
+        <div class="card-content">
+          <h4>Satkosia Gorge</h4>
+          <p>Visit the breathtaking Satkosia Gorge, a haven for wildlife and nature lovers, nestled along the Mahanadi river.</p>
+          <a href="#">See Details</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="image/jagannath.jpeg" alt="Jagannath Temple">
+        <div class="card-content">
+          <h4>Jagannath Temple</h4>
+          <p>Explore the spiritual heart of Nayagarh at the historic Jagannath Temple, a center of faith and tradition.</p>
+          <a href="#">Temple Info</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="image/kuanria.jpg" alt="Kuanria Dam">
+        <div class="card-content">
+          <h4>Kuanria Dam</h4>
+          <p>Relax by the scenic Kuanria Dam, a popular spot for picnics, boating, and bird watching amidst serene surroundings.</p>
+          <a href="#">Plan Visit</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    &copy; 2025 Nayagarh Geographic Region. All rights reserved.
+  </footer>
+  <script>
+    function scrollToSection(id) {
+      const el = document.getElementById(id);
+      if (el) el.scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>

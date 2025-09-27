@@ -1,0 +1,440 @@
+/* ===============================
+   Global Reset & Typography
+   =============================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+#intro {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      overflow: hidden;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    #intro video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    #intro h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+      color: white;
+      font-size: 24px;
+    }
+
+    #intro p {
+      font-size: 1.2rem;
+      margin-top: 20px;
+      font-weight: 500;
+      color: blue; 
+      text-shadow: 1px 1px 8px rgba(0,0,0,0.7);
+    }
+
+    /* Make text responsive on small screens */
+    @media (max-width: 768px) {
+      #intro h1 {
+        font-size: 2rem;
+      }
+      #intro p {
+        font-size: 1rem;
+      }
+    }
+  
+
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  line-height: 1.7;
+  color: #2c3e50;
+  background-color: #f8f9fa;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+body {
+  background-color: lightblue; /* change hex code if you pick another */
+  color: #222; /* keep text readable */
+  font-family: 'Poppins', sans-serif;
+}
+body.dark-mode {
+  background-color: #1e1e1e;
+  color: #f1f1f1;
+}
+
+
+
+
+h1, h2, h3, h4 {
+  font-family: "Georgia", serif;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.5em;
+  color: #1a202c;
+}
+
+p {
+  margin-bottom: 1em;
+  font-size: 1.05rem;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+
+/* ===============================
+   Navbar Styling
+   =============================== */
+header {
+  transition: background 0.4s ease, box-shadow 0.4s ease;
+}
+
+header a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+header a:hover {
+  color: #ffe082;
+}
+
+#theme-toggle {
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+#theme-toggle:hover {
+  transform: rotate(20deg);
+}
+/* Dark Mode Headings */
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark h4 {
+  color: #ffffff;  /* Makes all headings white in dark mode */
+}
+
+/* Optional: make links inside sections more visible in dark mode */
+body.dark section a {
+  color: #90cdf4;
+}
+body.dark #intro h1 {
+  color: black;
+}
+
+body.dark #intro p {
+  color: black; /* light blue-ish for contrast */
+}
+
+body.dark #intro span {
+  color: #ffeb3b; /* keep Chhena Poda highlight bright */
+}
+
+
+/* Sticky Navbar Shadow */
+header.shadow-lg {
+  background-color: rgba(0, 86, 179, 0.95);
+  backdrop-filter: blur(8px);
+}
+.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+section {
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+
+/* ===============================
+   Hero Section
+   =============================== */
+#intro h1 {
+  animation: fadeDown 1.5s ease;
+}
+
+#intro p {
+  animation: fadeUp 2s ease;
+}
+
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+   .community {
+      padding: 60px 20px;
+      background: lightblue ;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-title h2 {
+      font-size: 2.5rem;
+      color: #222;
+      font-weight: bold;
+    }
+
+    .section-title .subtitle {
+      font-size: 1.1rem;
+      color: #666;
+      margin-top: 10px;
+    }
+
+    .community-content {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .community-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 20px;
+      flex: 1;
+    }
+
+    .stat-box {
+      background: #fff;
+      border-radius: 12px;
+      padding: 25px 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .stat-box:hover {
+      transform: translateY(-5px);
+    }
+
+    .stat-number {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #2c7be5;
+      margin-bottom: 10px;
+    }
+
+    .community-image {
+      flex: 1;
+      text-align: center;
+    }
+
+    .community-image img {
+      max-width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+      width: 800px;
+      height: 400px;
+    
+    }
+/* ===============================
+   Section Styling
+   =============================== */
+section {
+  padding: 3rem 1.5rem;
+}
+
+section h2 {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+section h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 60%;
+  height: 3px;
+  background: linear-gradient(90deg, #007bff, #00c6ff);
+  border-radius: 2px;
+}
+
+/* Card-like feel */
+section p, section ul {
+  background: #fff;
+  padding: 1.2rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+}
+
+/* Lists */
+ul li {
+  margin-bottom: 0.5rem;
+  padding-left: 0.5rem;
+}
+/* Side by side image layout */
+.img-pair {
+  display: flex;
+  gap: 1rem; /* space between images */
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.img-pair img {
+  width: 48%;        /* each image takes about half the container */
+  height: auto;      /* keeps aspect ratio */
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* On mobile, stack vertically */
+@media (max-width: 768px) {
+  .img-pair {
+    flex-direction: column;
+    align-items: center;
+  }
+  .img-pair img {
+    width: 100%;
+  }
+}
+
+
+/* ===============================
+   Buttons & Links
+   =============================== */
+button, a.button {
+  background: #007bff;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover, a.button:hover {
+  background: #0056b3;
+  transform: scale(1.05);
+}
+
+/* ===============================
+   Video Section
+   =============================== */
+video {
+  border: 6px solid #007bff;
+  border-radius: 15px;
+  transition: transform 0.4s ease;
+}
+
+video:hover {
+  transform: scale(1.02);
+}
+
+/* ===============================
+   Footer
+   =============================== */
+footer {
+  background: linear-gradient(90deg, #0056b3, #007bff);
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.95rem;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* ===============================
+   Dark Mode Support
+   =============================== */
+body.dark {
+  background-color: #1e293b;
+  color: #e2e8f0;
+}
+
+body.dark header {
+  background-color: #0f172a !important;
+}
+
+body.dark section p, 
+body.dark section ul {
+  background-color: #334155;
+  color: #e2e8f0;
+}
+
+body.dark footer {
+  background: linear-gradient(90deg, #0f172a, #1e293b);
+}
+
+/* ===============================
+   Media Queries (Responsive)
+   =============================== */
+@media (max-width: 768px) {
+  header nav ul {
+    flex-direction: column;
+    background: rgba(0, 86, 179, 0.95);
+    padding: 1rem;
+    border-radius: 8px;
+  }
+
+  section {
+    padding: 2rem 1rem;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+}
+  /* ============================= */
+/* Two images side by side layout */
+/* ============================= */
+.img-pair {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem; /* space between images */
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.img-pair img {
+  flex: 1 1 300px; /* flexible, min width 300px */
+  max-width: 48%; /* two images side by side */
+  height: auto;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Responsive: stack images on small screens */
+@media screen and (max-width: 768px) {
+  .img-pair img {
+    max-width: 100%;
+  }
+}
+
+
